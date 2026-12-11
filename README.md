@@ -35,7 +35,7 @@ The file is read at startup, so changes made by editing it take effect after a r
 
 ## Requirements
 
-- Minecraft 26.3
+- Minecraft 26.4
 - Fabric Loader 0.20.1 or newer
 - Fabric API
 
